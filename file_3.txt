@@ -1,1 +1,2 @@
 Hello from file_3!
+Today is Saturday!
